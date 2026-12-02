@@ -17,9 +17,8 @@ The art comes from Rustic Meal Retexture, Medieval Overhaul or both. This mod co
 Something has to raise your colony's tech level as you play, such as Vanilla Factions Expanded - Tribals. Without one,
 your colony stays at the age it starts in, so its meals never change.
 
-Nutrient paste comes from a dispenser, soups and stews from a pot and ruined grills from a grill going cold, not from
-a bill, so the ones your colony makes use the normal art. Pemmican, baby food and the survival meal pallet keep the
-game's art in every age.
+Nutrient paste comes from a dispenser and ruined grills from a grill going cold, not from a bill, so the ones your
+colony makes use the normal art. Pemmican, baby food and the survival meal pallet keep the game's art in every age.
 
 ## Requirements
 
