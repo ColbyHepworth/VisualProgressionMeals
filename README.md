@@ -5,7 +5,7 @@ meals made after use the normal art. Old meals keep their look until they're eat
 The art comes from Rustic Meal Retexture, Medieval Overhaul or both. This mod contains none.
 
 - With Rustic Meal Retexture: simple, fine and lavish meals, packaged survival meals, and Vanilla Cooking Expanded's
-  gourmet meals, bakes, desserts and grills get its art.
+  gourmet meals, bakes, desserts, grills, soups and stews get its art.
 - With Medieval Overhaul: simple, fine and lavish meals and packaged survival meals get Medieval Overhaul's art.
 - With both: those meals use Rustic Meal Retexture's art in the tribal age and Medieval Overhaul's in the medieval
   age, except packaged survival meals, which use Medieval Overhaul's in both. The Vanilla Cooking Expanded meals use
@@ -22,7 +22,7 @@ colony makes use the normal art. Pemmican, baby food and the survival meal palle
 
 ## Requirements
 
-[Visual Progression Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3834891951) 1.1 or later, and
+[Visual Progression Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3834891951) 1.8 or later, and
 [Rustic Meal Retexture](https://steamcommunity.com/sharedfiles/filedetails/?id=3453364177),
 [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926) or both. Load it after them, and
 Rustic Meal Retexture after Medieval Overhaul.
